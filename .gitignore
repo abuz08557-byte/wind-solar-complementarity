@@ -1,0 +1,77 @@
+# ==========================================
+# Python virtual environments
+# ==========================================
+
+.venv/
+venv/
+env/
+
+# ==========================================
+# Python cache and compiled files
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Jupyter Notebook checkpoints
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# Python build and distribution files
+# ==========================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# Testing and development caches
+# ==========================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Visual Studio Code local configuration
+# ==========================================
+
+.vscode/
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Environment variables and credentials
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+
+*.tmp
+*.log
+*.bak
+
+# ==========================================
+# Dataset files pending publication review
+# ==========================================
+
+data/electricity.csv
+data/electricity_clean.csv
