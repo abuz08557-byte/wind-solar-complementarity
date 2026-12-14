@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this research project, please cite it using the metadata below."
+title: "Wind and Solar Energy Complementarity in France (2022–2024)"
+authors:
+  - family-names: "Ehsan"
+    given-names: "Muhammad Abuzar"
+    affiliation: "Centrale Méditerranée"
+type: software
+repository-code: "https://github.com/abuz08557-byte/wind-solar-complementarity"
+license: MIT
+abstract: >-
+  Statistical analysis and mathematical optimization of
+  wind and solar energy complementarity in France
+  during the period 2022–2024. The project investigates
+  renewable electricity generation variability,
+  temporal complementarity, and minimum-variance
+  portfolio optimization using historical electricity
+  generation data and reproducible Python workflows.
+keywords:
+  - renewable energy
+  - wind energy
+  - solar energy
+  - energy complementarity
+  - energy systems
+  - mathematical optimization
+  - minimum variance
+  - portfolio optimization
+  - time series analysis
+  - complex systems engineering
+  - scientific computing
+  - reproducible research
+  - France
+  
