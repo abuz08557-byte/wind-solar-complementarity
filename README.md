@@ -6,10 +6,7 @@ This project investigates the temporal complementarity
 between wind and solar electricity generation in France
 using half-hourly electricity data from 2022 to 2024.
 
-The study examines whether combining wind and solar
-generation can reduce renewable electricity production
-variability, decrease the frequency of low-generation
-periods, and contribute to electricity demand coverage.
+The study examines whether combining wind and solar generation can reduce renewable electricity production variability, decrease the frequency of low-generation observations, and contribute to electricity demand coverage.
 
 The analysis integrates descriptive statistics,
 temporal pattern analysis, correlation and covariance
